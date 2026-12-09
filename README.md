@@ -29,5 +29,5 @@ Before creating the web scraper, I had two previous Minimum Viable Products prop
 The typescript was created with the assistance of AI.
 
 # **For the Reviewer:**
-Please take a look at this commit: https://github.com/Galboinkus/juxta-web-scraper/commit/7889d7d3c2774c7102d154c4e2c2a9479a16e8f8
+Please take a look at this [commit](https://github.com/Galboinkus/web-scraper-juxta/commit/abaca5ed595b93ffef3027f7bd93ad3989eb91a3):
 You can make any comments about the scripts, my approaches I mentioned in the README, or just how the Juxta links generally look in Scholarly Editing Journal.
